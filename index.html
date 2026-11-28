@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mazen Eng · 10.12.2026</title>
+<title>Mazen &amp; Engy · 10.12.2026</title>
 <meta name="description" content="save the Date · Thursday 10 December 2026 · 7:00pm · Radisson Blu Alex West">
 <meta name="theme-color" content="#3a3629">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sharafyasmeen-stack.github.io/Mazen-Engy-wedding-invitation/">
-<meta property="og:title" content="Mazen Eng · 10.12.2026">
+<meta property="og:title" content="Mazen &amp; Engy · 10.12.2026">
 <meta property="og:description" content="save the Date · Thursday 10 December 2026 · 7:00pm">
 <meta property="og:image" content="https://sharafyasmeen-stack.github.io/Mazen-Engy-wedding-invitation/preview.jpg">
 <meta property="og:image:secure_url" content="https://sharafyasmeen-stack.github.io/Mazen-Engy-wedding-invitation/preview.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Tulle envelope with pearls: Mazen Eng, 10.12.2026">
+<meta property="og:image:alt" content="Tulle envelope with pearls: Mazen &amp; Engy, 10.12.2026">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://sharafyasmeen-stack.github.io/Mazen-Engy-wedding-invitation/preview.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,8 +44,8 @@ body::before{content:"";position:fixed;inset:-12%;background:url(img/backdrop.jp
 .in{position:absolute;inset:0}
 .a{position:absolute;display:block}
 .t{position:absolute;left:0;width:1080px;text-align:center;line-height:1;white-space:nowrap;color:var(--ink)}
-.save{top:881px;font-size:44px;font-weight:300;color:#171614}
-.day{top:930px;font-size:40px;font-weight:300;color:#6d6555}
+.save{top:956px;font-size:53px;font-weight:300;color:#171614}
+.day{top:1013px;font-size:48px;font-weight:300;color:#6d6555}
 .date{top:1115px;font-size:82px;font-weight:200;letter-spacing:-.035em}
 .time{top:1221px;font-size:86px;font-weight:300}
 .where{top:710px;font-size:48px;font-weight:200}
@@ -92,7 +92,7 @@ body::before{content:"";position:fixed;inset:-12%;background:url(img/backdrop.jp
   <div id="stage">
 
     <section class="pg" id="p1" aria-label="Envelope">
-      <img class="cover" id="env" src="img/envelope.jpg" alt="Tulle envelope with pearls holding a lace card: Mazen Eng, 10.12.2026">
+      <img class="cover" id="env" src="img/envelope.jpg" alt="Tulle envelope with pearls holding a lace card: Mazen &amp; Engy, 10.12.2026">
       <div class="hint rv" data-k="up" data-d="900" id="hint1">
         <span id="hintText">scroll to open</span>
         <svg class="chev" viewBox="0 0 44 24" aria-hidden="true"><path d="M4 5l18 14L40 5"/></svg>
@@ -105,10 +105,9 @@ body::before{content:"";position:fixed;inset:-12%;background:url(img/backdrop.jp
       <div class="fl tr rv" data-k="flTR" data-d="0"><img src="img/fl_tr.webp" alt=""></div>
       <div class="fl bl rv" data-k="flBL" data-d="200"><img src="img/fl_bl.webp" alt=""></div>
       <div class="box"><div class="in">
-        <img class="a rv" id="title2" data-k="fade" data-d="0" src="img/title.webp" alt="Mazen Eng" style="left:220px;top:548px;width:592px;height:330px">
+        <img class="a rv" id="title2" data-k="fade" data-d="0" src="img/title.webp" alt="Mazen & Engy" style="left:200px;top:620px;width:635px;height:330px">
         <p class="t save rv" data-k="up" data-d="150">save the Date</p>
         <p class="t day rv" data-k="up" data-d="300">Thursday</p>
-        <img class="a rv" data-k="wipe" data-d="420" src="img/div2a.webp" alt="" style="left:300px;top:994px;width:472px;height:135px">
         <p class="t date rv" data-k="up" data-d="600">10 . December . 2026</p>
         <p class="t time rv" data-k="up" data-d="780">7:00pm</p>
         <img class="a rv" data-k="wipe" data-d="900" src="img/div2b.webp" alt="" style="left:335px;top:1326px;width:403px;height:120px">
@@ -162,12 +161,12 @@ const TOUCH=matchMedia('(pointer: coarse)').matches;
 if(TOUCH) $('#hintText').textContent='swipe up to open';
 
 /* the card title in the envelope photo, and where the same title sits on page 2 */
-const C1={x:545,y:885}, C2={x:517,y:697.5}, TSCALE=1.59, TROT=-4.1;
+const C1={x:548,y:890}, C2={x:534,y:785}, TSCALE=1.786, TROT=-5.3;
 const L={};
 
 function layout(){
   const vw=innerWidth, vh=innerHeight;
-  const W=Math.min(vw, vh*0.58), H=vh;
+  const W=Math.round(vw/vh<=0.75?vw:Math.min(vw,vh*0.58)), H=Math.round(vh);
   frame.style.width=W+'px'; frame.style.height=H+'px';
   const s=W/1080, Hs=H/s; L.s=s; L.Hs=Hs;
   stage.style.height=Hs+'px'; stage.style.transform='scale('+s+')';
@@ -179,12 +178,13 @@ function layout(){
   env.style.transformOrigin=(k*C1.x)+'px '+(k*C1.y)+'px';
   L.bs=Math.min(1,Hs/1920);
   L.t2=(Hs-1920)/2;
-  L.t3=(Hs-1920)*(Hs>=1920?0.42:1);
+  L.t3=Hs>=1920?(Hs-1920)*0.42:(Hs-1920)/2;
   const b2=$('#p2 .box'), b3=$('#p3 .box');
   b2.style.top=L.t2+'px'; b3.style.top=L.t3+'px';
   b2.style.transform=b3.style.transform='scale('+L.bs+')';
   for(const f of $$('.fl')) f.style.scale=L.bs;
-  $('#hint1').style.top=(Hs-280)+'px';
+  const envBottom=L.ey+1564*k;
+  $('#hint1').style.top=Math.min(Hs-120,Math.max(Hs-280,envBottom+24))+'px';
   hint2.style.top=(Hs-150)+'px';
 }
 function diveTarget(){
@@ -208,13 +208,13 @@ const DUR={up:1300,fade:1400,wipe:2600,write:2000,flTR:2600,flBL:2600,flBT:2600}
 const EASE={up:EZ.out,fade:EZ.out,wipe:EZ.io,write:EZ.soft,flTR:EZ.out,flBL:EZ.out,flBT:EZ.out};
 const clear=el=>el.getAnimations().forEach(a=>a.cancel());
 const run=(el,kf,o)=>el.animate(kf,Object.assign({fill:'both'},o));
-function fadeTo(el,to,o){const from=getComputedStyle(el).opacity;clear(el);return run(el,[{opacity:from},{opacity:to}],o);}
+function fadeTo(el,to,o){const from=getComputedStyle(el).opacity;clear(el);const a=run(el,[{opacity:from},{opacity:to}],o);a.finished.then(()=>{el.style.opacity=to;a.cancel();}).catch(()=>{});return a;}
 function reveal(p,base,skip){
   for(const el of p.querySelectorAll('.rv')){
     clear(el);
     if(el===skip) continue;
     const k=el.dataset.k;
-    run(el,KF[k],{duration:RM?400:DUR[k],delay:RM?base:base+(+el.dataset.d||0),easing:EASE[k]});
+    run(el,KF[k],{duration:RM?400:DUR[k],delay:RM?base:base+(+el.dataset.d||0),easing:EASE[k],fill:'backwards'});
   }
 }
 function show(p){p.style.visibility='visible';}
@@ -241,7 +241,8 @@ function dive(){
   run(env,[{transform:'translate(0px,0px) rotate(0deg) scale(1)'},{transform:diveTarget()}],{duration:2600,easing:EZ.dive});
   show(p2); clear(p2);
   const inn=p2.querySelector('.in'); if(inn) clear(inn);
-  run(p2,[{opacity:0},{opacity:1}],{duration:1150,delay:1350,easing:EZ.io});
+  const pa=run(p2,[{opacity:0},{opacity:1}],{duration:1150,delay:1350,easing:EZ.io});
+  pa.finished.then(()=>{p2.style.opacity=1;pa.cancel();}).catch(()=>{});
   reveal(p2,2350,title2);
   setTimeout(()=>{if(cur!==0){clear(p1);run(p1,[{opacity:0},{opacity:0}],{duration:1});p1.style.visibility='hidden';clear(env);}},2700);
   return 2900;
